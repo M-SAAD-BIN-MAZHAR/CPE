@@ -1,0 +1,42 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="chargerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6c5ce7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a29bfe;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#chargerGrad)"/>
+  
+  <!-- Charging pad base -->
+  <circle cx="150" cy="150" r="80" fill="#2d3436"/>
+  <circle cx="150" cy="150" r="75" fill="#636e72"/>
+  <circle cx="150" cy="150" r="65" fill="#2d3436"/>
+  
+  <!-- Charging surface -->
+  <circle cx="150" cy="150" r="60" fill="#000"/>
+  <circle cx="150" cy="150" r="55" fill="#0984e3" opacity="0.3"/>
+  
+  <!-- Wireless charging symbol -->
+  <g transform="translate(150,150)">
+    <!-- Wireless waves -->
+    <path d="M -25 -10 Q 0 -25 25 -10" stroke="#74b9ff" stroke-width="3" fill="none"/>
+    <path d="M -15 -5 Q 0 -15 15 -5" stroke="#74b9ff" stroke-width="3" fill="none"/>
+    <path d="M -8 0 Q 0 -8 8 0" stroke="#74b9ff" stroke-width="3" fill="none"/>
+    <circle cx="0" cy="5" r="3" fill="#74b9ff"/>
+  </g>
+  
+  <!-- Phone outline on pad -->
+  <rect x="125" y="120" width="50" height="80" fill="rgba(255,255,255,0.1)" rx="8" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+  
+  <!-- LED indicator -->
+  <circle cx="150" cy="90" r="4" fill="#00b894"/>
+  <circle cx="150" cy="90" r="6" fill="none" stroke="#00b894" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Power cable -->
+  <rect x="145" y="230" width="10" height="20" fill="#2d3436" rx="5"/>
+  <rect x="140" y="245" width="20" height="8" fill="#2d3436" rx="4"/>
+  
+  <!-- Brand text -->
+  <text x="150" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">WIRELESS</text>
+  <text x="150" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="rgba(255,255,255,0.8)">Fast Charger</text>
+</svg>

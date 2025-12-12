@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - E-Commerce Store</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='ecommerce.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="/">E-Store</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="/" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/shop" class="nav-link">Shop</a>
+                </li>
+                <li class="nav-item">
+                    <a href="/cart" class="nav-link">Cart (<span id="cart-count">0</span>)</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" id="logoutBtn">Logout</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="profile-container">
+            <h2>My Profile</h2>
+            <div class="profile-sections">
+                <div class="profile-info">
+                    <h3>Account Information</h3>
+                    <div id="userInfo">
+                        <!-- User info will be loaded here -->
+                    </div>
+                </div>
+                
+                <div class="order-history">
+                    <h3>Order History</h3>
+                    <div id="orderHistory">
+                        <!-- Order history will be loaded here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Load user profile data
+        async function loadProfile() {
+            try {
+                // This would typically fetch user data from the server
+                // For now, we'll show a placeholder
+                document.getElementById('userInfo').innerHTML = `
+                    <p><strong>Username:</strong> Current User</p>
+                    <p><strong>Email:</strong> user@example.com</p>
+                    <p><strong>Member since:</strong> 2025</p>
+                `;
+                
+                document.getElementById('orderHistory').innerHTML = `
+                    <p>No orders yet. <a href="/shop">Start shopping!</a></p>
+                `;
+            } catch (error) {
+                console.error('Error loading profile:', error);
+            }
+        }
+
+        // Logout functionality
+        document.getElementById('logoutBtn').addEventListener('click', async (e) => {
+            e.preventDefault();
+            
+            try {
+                const response = await fetch('/api/logout', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    }
+                });
+                
+                if (response.ok) {
+                    alert('Logged out successfully!');
+                    window.location.href = '/';
+                } else {
+                    alert('Logout failed');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                alert('An error occurred during logout');
+            }
+        });
+
+        // Load profile on page load
+        loadProfile();
+    </script>
+</body>
+</html>

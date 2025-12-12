@@ -1,0 +1,32 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="watchGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#watchGrad)"/>
+  
+  <!-- Watch band -->
+  <rect x="130" y="50" width="40" height="200" fill="#2c3e50" rx="20"/>
+  <rect x="135" y="55" width="30" height="190" fill="#34495e" rx="15"/>
+  
+  <!-- Watch face -->
+  <rect x="110" y="110" width="80" height="80" fill="#1a252f" rx="15"/>
+  <rect x="115" y="115" width="70" height="70" fill="#2c3e50" rx="10"/>
+  
+  <!-- Screen -->
+  <rect x="120" y="120" width="60" height="60" fill="#000" rx="8"/>
+  
+  <!-- Digital display -->
+  <text x="150" y="140" text-anchor="middle" font-family="monospace" font-size="12" fill="#00ff00">12:34</text>
+  <text x="150" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#0099ff">♥ 72 BPM</text>
+  <text x="150" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" fill="#ff6600">🔥 245 cal</text>
+  
+  <!-- Side button -->
+  <rect x="190" y="135" width="8" height="15" fill="#7f8c8d" rx="2"/>
+  
+  <!-- Brand text -->
+  <text x="150" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">SMART</text>
+  <text x="150" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="rgba(255,255,255,0.8)">Fitness Watch</text>
+</svg>
